@@ -16,7 +16,7 @@ No se ha comprobado con daltonismo.
 
 ## Instalación
 
-Hay ports para Orca, Ghostty, VS Code, Typora y CSS. Los pasos están en el
+Hay ports para Orca, Ghostty, Rex, VS Code, Zed, Neovim, Typora y CSS. Los pasos están en el
 [README en inglés](README.md#install).
 
 ## Créditos y licencia

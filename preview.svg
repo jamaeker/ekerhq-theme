@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Menlo, Consolas, monospace" font-size="14">
-<rect x="0" width="480" height="360" fill="#2b2d33"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="Menlo, Consolas, monospace" font-size="14">
+<rect x="0" width="480" height="640" fill="#2b2d33"/>
 <text x="24" y="36" fill="#dcdee3" font-size="18" font-weight="bold">EkerHQ Dark</text>
 <text x="24" y="60" fill="#b1b6bf">background #2b2d33</text>
 <rect x="16" y="78" width="448" height="150" rx="10" fill="#34373f" stroke="#43474f"/>
@@ -26,7 +26,18 @@
 <rect x="402" y="284" width="46" height="28" rx="6" fill="#dcdee3"/>
 <rect x="24" y="320" width="96" height="28" rx="8" fill="#8d9ad6"/>
 <text x="46" y="339" fill="#2b2d33">Button</text>
-<rect x="480" width="480" height="360" fill="#f2efe9"/>
+<rect x="24" y="368" width="432" height="1" fill="#545963"/>
+<text x="24" y="394" font-size="12" fill="#b1b6bf">Markdown in Typora</text>
+<text x="24" y="428" font-size="24" xml:space="preserve"><tspan fill="#f4b8e4" font-weight="bold" font-style="normal">Heading 1</tspan></text>
+<text x="24" y="460" font-size="20" xml:space="preserve"><tspan fill="#8caaee" font-weight="bold" font-style="normal">Heading 2</tspan></text>
+<text x="24" y="490" font-size="17" xml:space="preserve"><tspan fill="#81c8be" font-weight="bold" font-style="normal">Heading 3</tspan></text>
+<text x="24" y="518" font-size="14" xml:space="preserve"><tspan fill="#a6d189" font-weight="bold" font-style="normal">Heading 4   </tspan><tspan fill="#e5c890" font-weight="bold" font-style="normal">Heading 5   </tspan><tspan fill="#ef9f76" font-weight="bold" font-style="normal">Heading 6</tspan></text>
+<text x="24" y="552" font-size="14" xml:space="preserve"><tspan fill="#dcdee3" font-weight="normal" font-style="normal">Text with </tspan><tspan fill="#ef9f76" font-weight="bold" font-style="normal">bold</tspan><tspan fill="#dcdee3" font-weight="normal" font-style="normal">, </tspan><tspan fill="#f4b8e4" font-weight="normal" font-style="italic">italic</tspan><tspan fill="#dcdee3" font-weight="normal" font-style="normal"> and </tspan></text>
+<rect x="251" y="536" width="110" height="23" rx="4" fill="#34373f" stroke="#43474f"/>
+<text x="260" y="552" fill="#a6d189">inline code</text>
+<rect x="24" y="576" width="4" height="40" fill="#8d9ad6"/>
+<text x="44" y="601" fill="#99d1db">A quote, set apart from the text.</text>
+<rect x="480" width="480" height="640" fill="#f2efe9"/>
 <text x="504" y="36" fill="#2a2d35" font-size="18" font-weight="bold">EkerHQ Light</text>
 <text x="504" y="60" fill="#5b616c">background #f2efe9</text>
 <rect x="496" y="78" width="448" height="150" rx="10" fill="#faf8f4" stroke="#e5e0d6"/>
@@ -53,4 +64,15 @@
 <rect x="882" y="284" width="46" height="28" rx="6" fill="#666c77"/>
 <rect x="504" y="320" width="96" height="28" rx="8" fill="#4f46e5"/>
 <text x="526" y="339" fill="#ffffff">Button</text>
+<rect x="504" y="368" width="432" height="1" fill="#d2ccbf"/>
+<text x="504" y="394" font-size="12" fill="#5b616c">Markdown in Typora</text>
+<text x="504" y="428" font-size="24" xml:space="preserve"><tspan fill="#be185d" font-weight="bold" font-style="normal">Heading 1</tspan></text>
+<text x="504" y="460" font-size="20" xml:space="preserve"><tspan fill="#1d4ed8" font-weight="bold" font-style="normal">Heading 2</tspan></text>
+<text x="504" y="490" font-size="17" xml:space="preserve"><tspan fill="#0f766e" font-weight="bold" font-style="normal">Heading 3</tspan></text>
+<text x="504" y="518" font-size="14" xml:space="preserve"><tspan fill="#047857" font-weight="bold" font-style="normal">Heading 4   </tspan><tspan fill="#92400e" font-weight="bold" font-style="normal">Heading 5   </tspan><tspan fill="#c2410c" font-weight="bold" font-style="normal">Heading 6</tspan></text>
+<text x="504" y="552" font-size="14" xml:space="preserve"><tspan fill="#2a2d35" font-weight="normal" font-style="normal">Text with </tspan><tspan fill="#c2410c" font-weight="bold" font-style="normal">bold</tspan><tspan fill="#2a2d35" font-weight="normal" font-style="normal">, </tspan><tspan fill="#be185d" font-weight="normal" font-style="italic">italic</tspan><tspan fill="#2a2d35" font-weight="normal" font-style="normal"> and </tspan></text>
+<rect x="731" y="536" width="110" height="23" rx="4" fill="#faf8f4" stroke="#e5e0d6"/>
+<text x="740" y="552" fill="#047857">inline code</text>
+<rect x="504" y="576" width="4" height="40" fill="#4f46e5"/>
+<text x="524" y="601" fill="#0369a1">A quote, set apart from the text.</text>
 </svg>

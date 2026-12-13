@@ -58,6 +58,32 @@ Restart VS Code and choose **EkerHQ Dark** or **EkerHQ Light** with *Preferences
 In Typora, open *Settings > Appearance > Open Theme Folder*, copy both files from `typora/` there and
 restart Typora. Then choose **Ekerhq Dark** or **Ekerhq Light** in the *Themes* menu.
 
+### Rex
+
+```sh
+mkdir -p ~/.config/rex/themes && cp rex/* ~/.config/rex/themes/
+```
+
+Then pick the theme in Rex.
+
+### Zed
+
+```sh
+mkdir -p ~/.config/zed/themes && cp zed/ekerhq.json ~/.config/zed/themes/
+```
+
+Choose **EkerHQ Dark** or **EkerHQ Light** with *theme selector: toggle*.
+
+### Neovim
+
+The palette overrides [catppuccin/nvim](https://github.com/catppuccin/nvim). Copy
+`nvim/ekerhq_palette.lua` to `~/.config/nvim/lua/` and set:
+
+```lua
+require("catppuccin").setup({ color_overrides = require("ekerhq_palette") })
+vim.cmd.colorscheme("catppuccin-frappe") -- or "catppuccin-latte" for light
+```
+
 ### CSS
 
 Include [`css/ekerhq.css`](css/ekerhq.css) and use the variables, such as

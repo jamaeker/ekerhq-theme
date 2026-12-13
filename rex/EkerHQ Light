@@ -1,0 +1,23 @@
+# EkerHQ Light. Generated from palette.json.
+background = #f2efe9
+foreground = #2a2d35
+cursor-color = #2a2d35
+cursor-text = #f2efe9
+selection-background = #d2ccbf
+selection-foreground = #2a2d35
+palette = 0=#2a2d35
+palette = 1=#be123c
+palette = 2=#047857
+palette = 3=#af5109
+palette = 4=#1d4ed8
+palette = 5=#be185d
+palette = 6=#0e7490
+palette = 7=#676c76
+palette = 8=#5b616c
+palette = 9=#d31b44
+palette = 10=#047b56
+palette = 11=#a25904
+palette = 12=#2563eb
+palette = 13=#cc226d
+palette = 14=#077691
+palette = 15=#666c77
