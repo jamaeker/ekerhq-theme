@@ -28,7 +28,7 @@ Color blindness has not been tested.
 ### Orca
 
 ```sh
-orca plugin install <user>/<repo>   # or a path to a local clone
+orca plugin install jamaeker/ekerhq-theme   # or a path to a local clone
 ```
 
 Then pick the theme in Settings (appearance for the app, terminal for the terminal).
@@ -52,6 +52,11 @@ cp -R vscode ~/.vscode/extensions/jamaeker.ekerhq-theme-0.1.0
 ```
 
 Restart VS Code and choose **EkerHQ Dark** or **EkerHQ Light** with *Preferences: Color Theme*.
+
+### Typora
+
+In Typora, open *Settings > Appearance > Open Theme Folder*, copy both files from `typora/` there and
+restart Typora. Then choose **Ekerhq Dark** or **Ekerhq Light** in the *Themes* menu.
 
 ### CSS
 

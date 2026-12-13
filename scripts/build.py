@@ -6,6 +6,7 @@
 """
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -213,6 +214,143 @@ def preview():
     return "\n".join(out) + "\n"
 
 
+TYPORA = """/* EkerHQ @Label for Typora. Generated from palette.json by scripts/build.py. */
+:root {
+  color-scheme: @mode;
+  --bg-color: @background;
+  --side-bar-bg-color: @surface;
+  --text-color: @text;
+  --control-text-color: @textMuted;
+  --control-text-hover-color: @text;
+  --meta-content-color: @textMuted;
+  --primary-color: @accent;
+  --primary-btn-border-color: @accent;
+  --primary-btn-text-color: @onAccent;
+  --select-text-bg-color: @selection;
+  --select-text-font-color: @text;
+  --item-hover-bg-color: @raised;
+  --item-hover-text-color: @text;
+  --active-file-bg-color: @raised;
+  --active-file-text-color: @text;
+  --active-file-border-color: @accent;
+  --search-select-bg-color: @accent;
+  --search-select-text-color: @onAccent;
+  --rawblock-edit-panel-bd: @surface;
+  --window-border: 1px solid @border;
+}
+
+html { font-size: 17px; }
+html, body { background: var(--bg-color); color: var(--text-color); }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.7;
+}
+#write { max-width: 860px; margin: 0 auto; padding: 30px 30px 100px; caret-color: @accent; }
+::selection, *.in-text-selection { background: @selection; color: @text; }
+
+h1, h2, h3, h4, h5, h6 { color: @text; font-weight: 700; line-height: 1.3; margin: 1.4em 0 0.6em; }
+h1 { font-size: 2em; padding-bottom: 0.3em; border-bottom: 1px solid @border; }
+h2 { font-size: 1.55em; padding-bottom: 0.25em; border-bottom: 1px solid @border; }
+h3 { font-size: 1.3em; }
+h4 { font-size: 1.12em; }
+h5 { font-size: 1em; }
+h6 { font-size: 1em; }
+h1 { color: @keyword; }
+h2 { color: @function; }
+h3 { color: @tag; }
+h4 { color: @string; }
+h5 { color: @type; }
+h6 { color: @number; }
+p, ul, ol, blockquote, table, pre.md-fences { margin: 0.9em 0; }
+ul, ol { padding-left: 1.8em; }
+a { color: @accent; text-decoration: underline; }
+strong { color: @number; }
+em { color: @keyword; }
+h1 strong, h2 strong, h3 strong, h4 strong, h5 strong, h6 strong,
+h1 em, h2 em, h3 em, h4 em, h5 em, h6 em { color: inherit; }
+hr { height: 2px; border: 0; background: @border; margin: 1.8em 0; }
+mark { background: @selection; color: @text; padding: 0 0.2em; border-radius: 3px; }
+blockquote { border-left: 4px solid @accent; padding: 0.1em 1em; color: @attribute; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid @borderStrong; padding: 6px 12px; }
+th { background: @surface; font-weight: 700; }
+
+code, tt, kbd { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; }
+code, tt {
+  background: @surface; color: @string;
+  border: 1px solid @border; border-radius: 4px; padding: 1px 5px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+kbd { background: @surface; border: 1px solid @borderStrong; border-radius: 4px; padding: 2px 6px; }
+pre.md-fences {
+  background: @codeBackground; border: 1px solid @borderStrong; border-radius: 8px; padding: 12px 14px;
+}
+pre.md-meta-block, .md-rawblock, .md-math-block { color: @textMuted; }
+sup.md-footnote { background: @raised; color: @textSecondary; }
+.md-meta, .md-comment { color: @textMuted; }
+.md-task-list-item > input { accent-color: @accent; }
+
+/* Code blocks */
+.cm-s-inner.CodeMirror, .cm-s-inner .CodeMirror-gutters { background: transparent; color: @text; border: 0; }
+.cm-s-inner .CodeMirror-linenumber { color: @textMuted; }
+.cm-s-inner div.CodeMirror-cursor { border-left: 2px solid @accent; }
+.cm-s-inner .CodeMirror-selected, .cm-s-inner .CodeMirror-selectedtext { background: @selection; }
+.cm-s-inner .cm-comment { color: @comment; font-style: italic; }
+.cm-s-inner .cm-keyword { color: @keyword; }
+.cm-s-inner .cm-string, .cm-s-inner .cm-string-2 { color: @string; }
+.cm-s-inner .cm-number, .cm-s-inner .cm-atom { color: @number; }
+.cm-s-inner .cm-def { color: @function; }
+.cm-s-inner .cm-variable-2, .cm-s-inner .cm-variable { color: @text; }
+.cm-s-inner .cm-variable-3, .cm-s-inner .cm-type, .cm-s-inner .cm-builtin { color: @type; }
+.cm-s-inner .cm-property, .cm-s-inner .cm-tag { color: @tag; }
+.cm-s-inner .cm-attribute, .cm-s-inner .cm-qualifier { color: @attribute; }
+.cm-s-inner .cm-operator, .cm-s-inner .cm-bracket, .cm-s-inner .cm-meta { color: @textSecondary; }
+.cm-s-inner .cm-header { color: @function; }
+.cm-s-inner .cm-link { color: @attribute; }
+.cm-s-inner .cm-positive { color: @string; }
+.cm-s-inner .cm-negative { color: @keyword; }
+
+/* Source code mode */
+#typora-source, .cm-s-typora-default.CodeMirror { background: @background; color: @text; }
+.cm-s-typora-default div.CodeMirror-cursor { border-left: 2px solid @accent; }
+.cm-s-typora-default .cm-header-1 { color: @keyword; }
+.cm-s-typora-default .cm-header-2 { color: @function; }
+.cm-s-typora-default .cm-header-3 { color: @tag; }
+.cm-s-typora-default .cm-header-4 { color: @string; }
+.cm-s-typora-default .cm-header-5 { color: @type; }
+.cm-s-typora-default .cm-header-6 { color: @number; }
+.cm-s-typora-default .cm-comment, .cm-s-typora-default .cm-code { color: @string; }
+.cm-s-typora-default .cm-strong { color: @number; }
+.cm-s-typora-default .cm-em { color: @keyword; }
+.cm-s-typora-default .cm-quote { color: @attribute; }
+.cm-s-typora-default .cm-string { color: @string; }
+.cm-s-typora-default .cm-link, .cm-s-typora-default .cm-url { color: @attribute; }
+.cm-s-typora-default .cm-tag, .cm-s-typora-default .cm-property { color: @tag; }
+.cm-s-typora-default .cm-atom, .cm-s-typora-default .cm-number { color: @number; }
+.cm-s-typora-default .CodeMirror-selected, .cm-s-typora-default .CodeMirror-selectedtext { background: @selection; }
+
+/* Sidebar, footer and dialogs */
+#typora-sidebar { background: @surface; border-right: 1px solid @border; }
+footer.ty-footer { background: @background; border-color: @border; color: @textMuted; }
+#typora-quick-open, #typora-quick-open input, .auto-suggest-container, .dropdown-menu,
+.modal-content, div.code-tooltip, div.code-tooltip-content, .md-hover-tip .md-arrow:after {
+  background: @surface; color: @text; border-color: @borderStrong;
+}
+.typora-quick-open-item.active, .typora-quick-open-item:hover { background: @raised; color: @text; }
+input, select, textarea { background: @surface; color: @text; border-color: @borderStrong; }
+.btn-primary { background: @accent; border-color: @accent; color: @onAccent; }
+"""
+
+
+def typora(mode, theme):
+    ui = theme["ui"]
+    # Syntax colors are only checked against surfaces at least as contrasting as the background.
+    code_background = ui["surface"] if mode == "light" else ui["background"]
+    values = {**ui, **theme["syntax"], "mode": mode, "Label": theme["label"], "codeBackground": code_background}
+    return re.sub(r"@([A-Za-z]+)", lambda m: values.get(m[1], m[0]), TYPORA)
+
+
 def outputs():
     files = {
         "orca-plugin.json": orca_manifest(),
@@ -223,6 +361,7 @@ def outputs():
     for mode, theme in THEMES.items():
         files[f"themes/{mode}.json"] = orca_app(mode, theme)
         files[f"terminal/{mode}.json"] = orca_terminal(mode, theme)
+        files[f"typora/ekerhq-{mode}.css"] = typora(mode, theme)
         files[f"ghostty/ekerhq-{mode}"] = ghostty(theme)
         files[f"vscode/themes/ekerhq-{mode}.json"] = vscode_theme(mode, theme)
     return files
