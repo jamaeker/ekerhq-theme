@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Menlo, Consolas, monospace" font-size="14">
+<rect x="0" width="480" height="360" fill="#2b2d33"/>
+<text x="24" y="36" fill="#dcdee3" font-size="18" font-weight="bold">EkerHQ Dark</text>
+<text x="24" y="60" fill="#b1b6bf">background #2b2d33</text>
+<rect x="16" y="78" width="448" height="150" rx="10" fill="#34373f" stroke="#43474f"/>
+<text x="32" y="108" xml:space="preserve"><tspan fill="#8e94a0">// Settings for the reader</tspan></text>
+<text x="32" y="134" xml:space="preserve"><tspan fill="#f4b8e4">function </tspan><tspan fill="#8caaee">greet</tspan><tspan fill="#dcdee3">(name: </tspan><tspan fill="#e5c890">string</tspan><tspan fill="#dcdee3">) {</tspan></text>
+<text x="32" y="160" xml:space="preserve"><tspan fill="#f4b8e4">  const </tspan><tspan fill="#dcdee3">size = </tspan><tspan fill="#ef9f76">18</tspan></text>
+<text x="32" y="186" xml:space="preserve"><tspan fill="#f4b8e4">  return </tspan><tspan fill="#a6d189">"Hello, "</tspan><tspan fill="#dcdee3"> + name</tspan></text>
+<text x="32" y="212" xml:space="preserve"><tspan fill="#dcdee3">}</tspan></text>
+<rect x="24" y="248" width="46" height="28" rx="6" fill="#43474f"/>
+<rect x="78" y="248" width="46" height="28" rx="6" fill="#e78284"/>
+<rect x="132" y="248" width="46" height="28" rx="6" fill="#a6d189"/>
+<rect x="186" y="248" width="46" height="28" rx="6" fill="#e5c890"/>
+<rect x="240" y="248" width="46" height="28" rx="6" fill="#8caaee"/>
+<rect x="294" y="248" width="46" height="28" rx="6" fill="#f4b8e4"/>
+<rect x="348" y="248" width="46" height="28" rx="6" fill="#81c8be"/>
+<rect x="402" y="248" width="46" height="28" rx="6" fill="#bbbfc8"/>
+<rect x="24" y="284" width="46" height="28" rx="6" fill="#8f959f"/>
+<rect x="78" y="284" width="46" height="28" rx="6" fill="#eea0a3"/>
+<rect x="132" y="284" width="46" height="28" rx="6" fill="#bfe0a8"/>
+<rect x="186" y="284" width="46" height="28" rx="6" fill="#ebd4a7"/>
+<rect x="240" y="284" width="46" height="28" rx="6" fill="#a6bef4"/>
+<rect x="294" y="284" width="46" height="28" rx="6" fill="#f9d8f0"/>
+<rect x="348" y="284" width="46" height="28" rx="6" fill="#9ad6cd"/>
+<rect x="402" y="284" width="46" height="28" rx="6" fill="#dcdee3"/>
+<rect x="24" y="320" width="96" height="28" rx="8" fill="#8d9ad6"/>
+<text x="46" y="339" fill="#2b2d33">Button</text>
+<rect x="480" width="480" height="360" fill="#f2efe9"/>
+<text x="504" y="36" fill="#2a2d35" font-size="18" font-weight="bold">EkerHQ Light</text>
+<text x="504" y="60" fill="#5b616c">background #f2efe9</text>
+<rect x="496" y="78" width="448" height="150" rx="10" fill="#faf8f4" stroke="#e5e0d6"/>
+<text x="512" y="108" xml:space="preserve"><tspan fill="#676c76">// Settings for the reader</tspan></text>
+<text x="512" y="134" xml:space="preserve"><tspan fill="#be185d">function </tspan><tspan fill="#1d4ed8">greet</tspan><tspan fill="#2a2d35">(name: </tspan><tspan fill="#92400e">string</tspan><tspan fill="#2a2d35">) {</tspan></text>
+<text x="512" y="160" xml:space="preserve"><tspan fill="#be185d">  const </tspan><tspan fill="#2a2d35">size = </tspan><tspan fill="#c2410c">18</tspan></text>
+<text x="512" y="186" xml:space="preserve"><tspan fill="#be185d">  return </tspan><tspan fill="#047857">"Hello, "</tspan><tspan fill="#2a2d35"> + name</tspan></text>
+<text x="512" y="212" xml:space="preserve"><tspan fill="#2a2d35">}</tspan></text>
+<rect x="504" y="248" width="46" height="28" rx="6" fill="#2a2d35"/>
+<rect x="558" y="248" width="46" height="28" rx="6" fill="#be123c"/>
+<rect x="612" y="248" width="46" height="28" rx="6" fill="#047857"/>
+<rect x="666" y="248" width="46" height="28" rx="6" fill="#af5109"/>
+<rect x="720" y="248" width="46" height="28" rx="6" fill="#1d4ed8"/>
+<rect x="774" y="248" width="46" height="28" rx="6" fill="#be185d"/>
+<rect x="828" y="248" width="46" height="28" rx="6" fill="#0e7490"/>
+<rect x="882" y="248" width="46" height="28" rx="6" fill="#676c76"/>
+<rect x="504" y="284" width="46" height="28" rx="6" fill="#5b616c"/>
+<rect x="558" y="284" width="46" height="28" rx="6" fill="#d31b44"/>
+<rect x="612" y="284" width="46" height="28" rx="6" fill="#047b56"/>
+<rect x="666" y="284" width="46" height="28" rx="6" fill="#a25904"/>
+<rect x="720" y="284" width="46" height="28" rx="6" fill="#2563eb"/>
+<rect x="774" y="284" width="46" height="28" rx="6" fill="#cc226d"/>
+<rect x="828" y="284" width="46" height="28" rx="6" fill="#077691"/>
+<rect x="882" y="284" width="46" height="28" rx="6" fill="#666c77"/>
+<rect x="504" y="320" width="96" height="28" rx="8" fill="#4f46e5"/>
+<text x="526" y="339" fill="#ffffff">Button</text>
+</svg>

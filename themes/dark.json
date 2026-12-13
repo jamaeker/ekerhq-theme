@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#2b2d33",
+    "--editor-surface": "#2b2d33",
+    "--card": "#34373f",
+    "--popover": "#34373f",
+    "--sidebar": "#34373f",
+    "--muted": "#34373f",
+    "--secondary": "#43474f",
+    "--accent": "#43474f",
+    "--border": "#43474f",
+    "--sidebar-border": "#43474f",
+    "--input": "#545963",
+    "--primary": "#8d9ad6",
+    "--ring": "#8d9ad6",
+    "--foreground": "#dcdee3",
+    "--card-foreground": "#dcdee3",
+    "--popover-foreground": "#dcdee3",
+    "--accent-foreground": "#dcdee3",
+    "--sidebar-foreground": "#dcdee3",
+    "--secondary-foreground": "#cdd0d7",
+    "--muted-foreground": "#b1b6bf",
+    "--primary-foreground": "#2b2d33"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#8e94a0",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#f4b8e4"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#a6d189"
+      }
+    },
+    {
+      "scope": [
+        "constant",
+        "constant.numeric",
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "#ef9f76"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#8caaee"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#e5c890"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#81c8be"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#99d1db"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#cdd0d7"
+      }
+    },
+    {
+      "scope": [
+        "variable"
+      ],
+      "settings": {
+        "foreground": "#dcdee3"
+      }
+    }
+  ]
+}

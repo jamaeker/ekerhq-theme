@@ -1,0 +1,28 @@
+{
+  "name": "ekerhq-theme",
+  "displayName": "EkerHQ Theme",
+  "description": "A calm dark and light palette with checked text contrast.",
+  "version": "0.1.0",
+  "publisher": "jamaeker",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "EkerHQ Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ekerhq-dark.json"
+      },
+      {
+        "label": "EkerHQ Light",
+        "uiTheme": "vs",
+        "path": "./themes/ekerhq-light.json"
+      }
+    ]
+  }
+}

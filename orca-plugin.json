@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 2,
+  "id": "ekerhq-theme",
+  "name": "EkerHQ Theme",
+  "version": "0.1.0",
+  "description": "A calm dark and light palette with checked text contrast.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "ekerhq-dark",
+        "title": "EkerHQ Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "ekerhq-light",
+        "title": "EkerHQ Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "ekerhq-dark",
+        "title": "EkerHQ Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "ekerhq-light",
+        "title": "EkerHQ Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
